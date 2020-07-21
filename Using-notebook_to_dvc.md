@@ -5,7 +5,7 @@ to a stage in the dvc pipeline.
 
 ### Stages
 
-The tool will transform each code cell in the notebook to a stage in the dvc pipeline. Every code cell in the notebook must have a markdown cell directly above it specifying the name of the stage it will be transformed to except for the very first code cell in the notebook where the markdown cell is optional. If the markdown cell is not given for the first code cell, it be treated as an import cell where all the import statements are extracted but any other code in the cell will note be included in the dvc pipeline. The format for providing the stage name in the markdown cell is by only writing the stage name in italics on the first line like this ```\**stagename\**```
+The tool will transform each code cell in the notebook to a stage in the dvc pipeline. Every code cell in the notebook must have a markdown cell directly above it specifying the name of the stage it will be transformed to except for the very first code cell in the notebook where the markdown cell is optional. If the markdown cell is not given for the first code cell, it be treated as an import cell where all the import statements are extracted but any other code in the cell will note be included in the dvc pipeline. The format for providing the stage name in the markdown cell is by only writing the stage name in italics on the first line like this ```**stagename**```
 
 
 Each code cell in the notebook will be transformed into a dvc stage in the dvc pipeline. For each dvc stage a python module will be created which executes the contents of the corresponding code cell. 
