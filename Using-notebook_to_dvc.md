@@ -1,4 +1,4 @@
-##Assumptions
+## Assumptions
 
 The key assumptions that are made is that the notebook is meant to be executed in a top down order and that each code cell corresponds
 to a stage in the dvc pipeline.
