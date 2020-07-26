@@ -11,3 +11,14 @@ The tool will transform each code cell in the notebook to a stage in the dvc pip
 ### Contents
 
 Contents of the code cells must be such that the notebook is meant to be executed in top down fashion. Magic functions can be handled by the tool but are discouraged. The usage of ```from _ import *``` is also discouraged.
+
+### Dependencies
+
+Ensure you have dvc installed as well as node.
+
+### Example
+
+First clone the repository. Then switch to the directory where you want to create the dvc project. 
+Run ```python {your_path}/notebook_to_dvc.py {your_notebook}.ipynb``` 
+
+This will generate a directory called ```code``` which contains all the python stage code. A bash script for running the dvc commands to create the pipeline will also be generated called ```script.sh``` . Make sure you have a dvc repository initialized then run the script.  
